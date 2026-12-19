@@ -1,6 +1,6 @@
-Python Projects
+# Python Projects
 
-This repository contains my Python practice projects.
+A collection of python projects developed while learning and practicing python programming.
 
 Projects
 
@@ -18,5 +18,5 @@ Skills
 - Python
 - Basic Programming
 - Problem Solving
-
+- Git & GitHub
 Created by vallipi sripriya
