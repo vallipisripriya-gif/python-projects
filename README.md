@@ -1,5 +1,7 @@
-# Python Projects
-
+- Handles invalid inputs.
+  - Includes exception handling.
+  - Prevents division by zero.
+  - # Python Projects
 A collection of python projects developed while learning and practicing python programming.
 
 Projects
